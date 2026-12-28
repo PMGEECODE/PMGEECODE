@@ -210,7 +210,10 @@ Website for a non-governmental organization — content-driven pages, donations,
 <sub>&gt;_ ./contribution_grid --visualize</sub>
 
 <p align="center">
-  <img src="github-contribution-grid-snake.svg" width="620" alt="Contribution snake">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="github-contribution-grid-snake-dark.svg">
+    <img src="github-contribution-grid-snake.svg" width="620" alt="Contribution snake">
+  </picture>
 </p>
 
 <table>

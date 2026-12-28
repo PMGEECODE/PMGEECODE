@@ -17,13 +17,16 @@ jobs:
       - uses: Platane/snk/svg-only@v1
         with:
           github_user_name: ${{ github.repository_owner }}
-          svg_out_path: github-contribution-grid-snake.svg
+          outputs: |
+            github-contribution-grid-snake.svg?palette=github-light
+            github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add github-contribution-grid-snake.svg
+          git add github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg
           if git commit -m "generated"; then
+            git pull --rebase
             git push
           fi
