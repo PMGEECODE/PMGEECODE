@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="360" viewBox="0 0 340 360">
+  <rect x="1" y="1" width="338" height="358" rx="12" fill="none" stroke="rgba(128,128,128,0.3)" stroke-dasharray="6 6"/>
+  <text x="170" y="170" text-anchor="middle" fill="#8B949E" font-family="monospace" font-size="13">3D contribution</text>
+  <text x="170" y="190" text-anchor="middle" fill="#8B949E" font-family="monospace" font-size="13">calendar (dark)</text>
+  <text x="170" y="216" text-anchor="middle" fill="#8B949E" font-family="monospace" font-size="11">generated daily by GitHub Actions</text>
+</svg>
